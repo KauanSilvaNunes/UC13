@@ -1,12 +1,19 @@
-import Botao from "./components/Botao"
-import Texto from "./components/Texto"
+import './App.css'
+import { ControlsPainelADM } from './pages/ControlsPainelADM'
+import PageLogin from './pages/PageLogin'
+
+  // display: flex;
+  // flex-direction: column;
+  // justify-content: center;
+  // align-items: center;
+  // height: 100vh;
 
 function App() {
 
+
   return (
-    <div id="identificador">
-        <Texto/>
-        <Botao/>
+    <div>
+    <ControlsPainelADM/>
     </div>
   )
 }

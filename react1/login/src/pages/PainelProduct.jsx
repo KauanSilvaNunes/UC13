@@ -1,6 +1,8 @@
 import { React, useState } from 'react'
 import MenuBar from '../components/painelProduct/MenuBar'
 import PainelMainClassificacaoFiscal from '../components/painelProduct/PainelMainClassificacaoFiscal'
+import PainelADDProdutos from '../components/painelProduct/PainelADDProdutos'
+import PainelFornecedores from '../components/painelProduct/PainelFornecedores'
 
 const PainelProduct = () => {
 
@@ -9,12 +11,8 @@ const PainelProduct = () => {
 
     const painelsProduct={
         classificacaoFiscal:(<PainelMainClassificacaoFiscal/>),
-        addProdutos:(<div>
-            <h1>Tela Add Produtos</h1>
-        </div>),
-        fornecedores:(<div>
-            <h1>Tela Fornecedores</h1>
-        </div>),
+        addProdutos:(<PainelADDProdutos/>),
+        fornecedores:(<PainelFornecedores/>),
         notaFiscal:(<div>
             <h1>Tela Nota Fiscal</h1>
         </div>),

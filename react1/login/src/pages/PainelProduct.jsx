@@ -1,8 +1,11 @@
 import { React, useState } from 'react'
-import MenuBar from '../components/painelProduct/MenuBar'
-import PainelMainClassificacaoFiscal from '../components/painelProduct/PainelMainClassificacaoFiscal'
-import PainelADDProdutos from '../components/painelProduct/PainelADDProdutos'
-import PainelFornecedores from '../components/painelProduct/PainelFornecedores'
+import MenuBar from '../components/painelEstoque/MenuBar'
+import PainelMainClassificacaoFiscal from '../components/painelEstoque/PainelMainClassificacaoFiscal'
+import PainelADDProdutos from '../components/painelEstoque/PainelADDProdutos'
+import PainelMainFornecedor from '../components/painelEstoque/PainelFornecedores'
+import PainelMainNotaFiscal from '../components/painelEstoque/PainelMainNotaFiscal'
+import PainelMainConsulta from '../components/painelEstoque/PainelMainConsulta'
+import PainelMainEntrada from '../components/painelEstoque/PainelEntrada'
 
 const PainelProduct = () => {
 
@@ -12,18 +15,12 @@ const PainelProduct = () => {
     const painelsProduct={
         classificacaoFiscal:(<PainelMainClassificacaoFiscal/>),
         addProdutos:(<PainelADDProdutos/>),
-        fornecedores:(<PainelFornecedores/>),
-        notaFiscal:(<div>
-            <h1>Tela Nota Fiscal</h1>
-        </div>),
-        entrada:(<div>
-            <h1>Tela Entrada</h1>
-        </div>),
-        saida:(<div>
-            <h1>Tela Saida</h1>
-        </div>),
-        estoque:(<div>
-            <h1>Tela Estoque</h1>
+        fornecedores:(<PainelMainFornecedor/>),
+        notaFiscal:(<PainelMainNotaFiscal/>),
+        entrada:(<PainelMainEntrada/>),
+        consulta:(<PainelMainConsulta/>),
+        relatorio:(<div>
+            <h1>Tela Relatório</h1>
         </div>)
     }
 

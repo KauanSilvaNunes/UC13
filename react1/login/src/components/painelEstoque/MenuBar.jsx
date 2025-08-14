@@ -16,8 +16,8 @@ const MenuBar = ({setActioPainelProduct}) => {
             <li onClick={()=>setActioPainelProduct("fornecedores")}> <FaTruckLoading/> Fornecedores</li> 
             <li onClick={()=>setActioPainelProduct("notaFiscal")}> <FaFileInvoiceDollar/> Nota Fiscal</li>
             <li onClick={()=>setActioPainelProduct("entrada")}><GoPackageDependents/> Entrada</li> 
-            <li onClick={()=>setActioPainelProduct("saida")}><GoPackageDependencies/> Saida</li>
-            <li onClick={()=>setActioPainelProduct("estoque")}><TbPackages/> Estoque</li>  
+            <li onClick={()=>setActioPainelProduct("consulta")}><GoPackageDependencies/> Consulta</li>
+            <li onClick={()=>setActioPainelProduct("relatorio")}><TbPackages/> Relatório</li>  
         </ul>
     </div>
   )
